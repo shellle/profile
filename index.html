@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creator Profile</title>
+    <!-- Tailwind CSSの読み込み -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Iconsの読み込み -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased bg-zinc-950 selection:bg-zinc-300 selection:text-zinc-900 scroll-smooth">
+
+    <!-- 1. ファーストビュー -->
+    <section class="min-h-screen flex flex-col justify-center items-center px-6 relative bg-zinc-950 text-white overflow-hidden">
+        <!-- 背景の微かな装飾 -->
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-zinc-900/50 rounded-full blur-3xl -z-10"></div>
+        
+        <div class="max-w-4xl w-full space-y-8 text-center z-10 flex flex-col items-center">
+            <div class="fade-in-section opacity-0 translate-y-10 transition-all duration-1000 ease-out" style="transition-delay: 0ms;">
+                <!-- プロフィールアイコン -->
+                <div class="w-32 h-32 md:w-40 md:h-40 rounded-full bg-zinc-800 border-4 border-zinc-800 mx-auto mb-6 overflow-hidden flex items-center justify-center shadow-xl">
+                    <img src="img/profile-icon.png" alt="Profile Icon" class="w-full h-full object-cover" />
+                </div>
+                
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight mb-4">
+                    横井 秀幸
+                </h1>
+                <p class="text-xl md:text-2xl text-zinc-300 font-medium tracking-wide">
+                    大阪府立大学 工学域 / Actria CEO / Engineer
+                </p>
+            </div>
+            <div class="fade-in-section opacity-0 translate-y-10 transition-all duration-1000 ease-out" style="transition-delay: 200ms;">
+                <p class="text-base md:text-lg text-zinc-400 max-w-2xl mx-auto leading-relaxed mt-4">
+                    Software Engineer / UI/UX Designer / Mechanical Engineer / AI Learner
+                </p>
+            </div>
+        </div>
+        <div class="absolute bottom-12 animate-bounce text-zinc-600">
+            <i data-lucide="arrow-down" class="w-7 h-7 stroke-[1.5]"></i>
+        </div>
+    </section>
+
+    <!-- 2. なぜ作るのか -->
+    <section class="py-32 px-6 bg-zinc-50 text-zinc-900">
+        <div class="max-w-5xl mx-auto">
+            <div class="fade-in-section opacity-0 translate-y-10 transition-all duration-1000 ease-out" style="transition-delay: 0ms;">
+                <h2 class="text-3xl md:text-4xl font-bold mb-16 text-center tracking-tight">課題解決のための「逆算」</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div class="fade-in-section opacity-0 translate-y-10 transition-all duration-1000 ease-out" style="transition-delay: 100ms;">
+                    <div class="space-y-6 text-lg leading-relaxed text-zinc-700">
+                        <p>
+                            根底にあるのは「人の役に立つ、少しでも良いものを作りたい」という思いです。その目的を達成するために、必要な領域の壁を越えて泥臭く学んできました。
+                        </p>
+                        <p>
+                            現代で最も広く価値を届けるために「スマホアプリ」を主戦場にし、
+                            UXを最大化するために「デザイン」を学び、
+                            より快適な体験を実現するために「AI」で機能を強化する。
+                            そして、ソフトウェアの限界を超えたい時のために「機械工学」を学んでいます。
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="fade-in-section opacity-0 translate-y-10 transition-all duration-1000 ease-out" style="transition-delay: 300ms;">
+                    <div class="grid grid-cols-2 gap-4 md:gap-6">
+                        <!-- Skill 1 -->
+                        <div class="bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-zinc-100 flex flex-col items-center text-center space-y-4 hover:-translate-y-1 hover:shadow-md transition-all">
+                            <div class="text-zinc-800 bg-zinc-50 p-4 rounded-full"><i data-lucide="smartphone" class="w-8 h-8 stroke-[1.5]"></i></div>
+                            <div>
+                                <h3 class="font-bold text-zinc-900 mb-1">スマホアプリ</h3>
+                                <p class="text-xs text-zinc-500 font-medium">価値を届ける主戦場</p>
+                            </div>
+                        </div>
+                        <!-- Skill 2 -->
+                        <div class="bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-zinc-100 flex flex-col items-center text-center space-y-4 hover:-translate-y-1 hover:shadow-md transition-all">
+                            <div class="text-zinc-800 bg-zinc-50 p-4 rounded-full"><i data-lucide="pen-tool" class="w-8 h-8 stroke-[1.5]"></i></div>
+                            <div>
+                                <h3 class="font-bold text-zinc-900 mb-1">デザイン</h3>
+                                <p class="text-xs text-zinc-500 font-medium">UXの最大化</p>
+                            </div>
+                        </div>
+                        <!-- Skill 3 -->
+                        <div class="bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-zinc-100 flex flex-col items-center text-center space-y-4 hover:-translate-y-1 hover:shadow-md transition-all">
+                            <div class="text-zinc-800 bg-zinc-50 p-4 rounded-full"><i data-lucide="code-2" class="w-8 h-8 stroke-[1.5]"></i></div>
+                            <div>
+                                <h3 class="font-bold text-zinc-900 mb-1">AI</h3>
+                                <p class="text-xs text-zinc-500 font-medium">快適な体験の実現</p>
+                            </div>
+                        </div>
+                        <!-- Skill 4 -->
+                        <div class="bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-zinc-100 flex flex-col items-center text-center space-y-4 hover:-translate-y-1 hover:shadow-md transition-all">
+                            <div class="text-zinc-800 bg-zinc-50 p-4 rounded-full"><i data-lucide="cpu" class="w-8 h-8 stroke-[1.5]"></i></div>
+                            <div>
+                                <h3 class="font-bold text-zinc-900 mb-1">機械工学</h3>
+                                <p class="text-xs text-zinc-500 font-medium">ハードウェアの制約突破</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. 実績 -->
+    <section class="py-32 px-6 bg-white text-zinc-900 border-t border-zinc-100">
+        <div class="max-w-5xl mx-auto">
+            <div class="fade-in-section opacity-0 translate-y-10 transition-all duration-1000 ease-out" style="transition-delay: 0ms;">
+                <h2 class="text-3xl md:text-4xl font-bold mb-16 text-center tracking-tight">Background & Awards</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- Award 1 -->
+
+                <!-- Award 3 -->
+                <div class="fade-in-section opacity-0 translate-y-10 transition-all duration-1000 ease-out" style="transition-delay: 200ms;">
+                    <div class="group p-8 rounded-2xl bg-zinc-50 border border-zinc-100 hover:border-zinc-300 transition-colors h-full flex flex-col justify-center">
+                        <span class="inline-block self-start px-3 py-1 bg-zinc-900 text-white text-xs font-medium rounded-full mb-4 tracking-wider">
+                            Algorithm
+                        </span>
+                        <h3 class="text-lg md:text-xl font-bold text-zinc-800 group-hover:text-zinc-950 transition-colors">
+                            <a href="https://atcoder.jp/users/latitu?contestType=heuristic" target="_blank" rel="noopener noreferrer" class="hover:underline hover:text-blue-600 transition-colors">AtCoder ヒューリスティック部門 水色レート <i data-lucide="external-link" class="inline w-4 h-4 align-text-bottom"></i></a>
+                        </h3>
+                    </div>
+                </div>
+                <!-- Award 4 -->
+                <div class="fade-in-section opacity-0 translate-y-10 transition-all duration-1000 ease-out" style="transition-delay: 300ms;">
+                    <div class="group p-8 rounded-2xl bg-zinc-50 border border-zinc-100 hover:border-zinc-300 transition-colors h-full flex flex-col justify-center">
+                        <span class="inline-block self-start px-3 py-1 bg-zinc-900 text-white text-xs font-medium rounded-full mb-4 tracking-wider">
+                            Hackathon
+                        </span>
+                        <h3 class="text-lg md:text-xl font-bold text-zinc-800 group-hover:text-zinc-950 transition-colors">
+                            <a href="https://www.omu.ac.jp/info/news/entry-03095.html" target="_blank" rel="noopener noreferrer" class="hover:underline hover:text-blue-600 transition-colors">JPHACKS 2022 Finalist / ブロックスポンサー賞 <i data-lucide="external-link" class="inline w-4 h-4 align-text-bottom"></i></a>
+                        </h3>
+                    </div>
+                </div>
+                                <div class="fade-in-section opacity-0 translate-y-10 transition-all duration-1000 ease-out" style="transition-delay: 0ms;">
+                    <div class="group p-8 rounded-2xl bg-zinc-50 border border-zinc-100 hover:border-zinc-300 transition-colors h-full flex flex-col justify-center">
+                        <span class="inline-block self-start px-3 py-1 bg-zinc-900 text-white text-xs font-medium rounded-full mb-4 tracking-wider">
+                            AI / LLM
+                        </span>
+                        <h3 class="text-lg md:text-xl font-bold text-zinc-800 group-hover:text-zinc-950 transition-colors">
+                            <a href="https://gci2.t.u-tokyo.ac.jp/" target="_blank" rel="noopener noreferrer" class="hover:underline hover:text-blue-600 transition-colors">東京大学 松尾研 GCI 2022 Summer 修了 <i data-lucide="external-link" class="inline w-4 h-4 align-text-bottom"></i></a>
+                        </h3>
+                    </div>
+                </div>
+                <!-- Award 2 -->
+                <div class="fade-in-section opacity-0 translate-y-10 transition-all duration-1000 ease-out" style="transition-delay: 100ms;">
+                    <div class="group p-8 rounded-2xl bg-zinc-50 border border-zinc-100 hover:border-zinc-300 transition-colors h-full flex flex-col justify-center">
+                        <span class="inline-block self-start px-3 py-1 bg-zinc-900 text-white text-xs font-medium rounded-full mb-4 tracking-wider">
+                            AI / LLM
+                        </span>
+                        <h3 class="text-lg md:text-xl font-bold text-zinc-800 group-hover:text-zinc-950 transition-colors">
+                            <a href="https://weblab.t.u-tokyo.ac.jp/news/20240926/" target="_blank" rel="noopener noreferrer" class="hover:underline hover:text-blue-600 transition-colors">東京大学 松尾研 サマースクール2023 大規模言語モデル 修了 <i data-lucide="external-link" class="inline w-4 h-4 align-text-bottom"></i></a>
+                        </h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. 過去の作品 -->
+    <section class="py-32 px-6 bg-zinc-950 text-zinc-50">
+        <div class="max-w-5xl mx-auto">
+            <div class="fade-in-section opacity-0 translate-y-10 transition-all duration-1000 ease-out" style="transition-delay: 0ms;">
+                <h2 class="text-3xl md:text-4xl font-bold mb-16 text-center tracking-tight text-white">Selected Works</h2>
+            </div>
+            
+            <div class="space-y-32">
+                <!-- Work 1 -->
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="fade-in-section opacity-0 translate-y-10 transition-all duration-1000 ease-out" style="transition-delay: 100ms;">
+                        <div class="aspect-video bg-zinc-900 rounded-2xl overflow-hidden border border-zinc-800 relative group flex items-center justify-center">
+                            <div class="absolute inset-0 bg-gradient-to-br from-zinc-800 to-zinc-900 opacity-50"></div>
+                            <!-- コードのチラ見せ演出 -->
+                                                        <img src="img/Lullaby_Lambs.png" alt="Lullaby Lambs Illustration" class="absolute z-10 w-full h-full object-cover opacity-40 left-0 top-0" />
+                            <div class="absolute inset-0 flex items-center justify-center z-20">
+                                <span class="text-3xl font-bold text-white tracking-widest opacity-90 group-hover:scale-110 transition-transform duration-500">Lullaby Lambs</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="fade-in-section opacity-0 translate-y-10 transition-all duration-1000 ease-out" style="transition-delay: 300ms;">
+                        <div class="space-y-6">
+                            <div>
+                                <h3 class="text-2xl md:text-3xl font-bold text-white mb-3">ラララム</h3>
+                                <div class="flex flex-wrap gap-2 text-xs font-mono text-zinc-400">
+                                    <span class="border border-zinc-700 px-2 py-1 rounded">Flutter</span>
+                                    <span class="border border-zinc-700 px-2 py-1 rounded">AI Orchestration</span>
+                                    <span class="border border-zinc-700 px-2 py-1 rounded">Architecture</span>
+                                </div>
+                            </div>
+                            <p class="text-zinc-400 leading-relaxed">
+                                デザイナーとの2名体制で開発したデッキ構築型カードゲーム。AIが適切なコードを生成できるよう30以上の設計ドキュメントを体系化。複雑な非同期処理を「アクションとキュー」の独自アーキテクチャで解決し、エンジニアリング領域の全域を実装しました。
+                            </p>
+                            <a href="https://aoirohitsuji.github.io/Lullaby_Lambs_homepage/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-medium text-white hover:text-zinc-300 transition-colors pb-1 border-b border-white hover:border-zinc-300">
+                                プロジェクトを見る <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Work 2 -->
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="fade-in-section opacity-0 translate-y-10 transition-all duration-1000 ease-out md:order-2" style="transition-delay: 100ms;">
+                        <div class="aspect-video bg-zinc-900 rounded-2xl overflow-hidden border border-zinc-800 relative group flex items-center justify-center">
+                            <div class="absolute inset-0 bg-gradient-to-tr from-blue-900/30 to-zinc-900 opacity-50"></div>
+                            <img src="img/D_2201.png" alt="Look for Stars Illustration" class="absolute z-10 w-full h-full object-cover opacity-40 left-0 top-0" />
+                            <div class="absolute inset-0 flex items-center justify-center z-20">
+                                <span class="text-3xl font-bold text-white tracking-widest opacity-90 group-hover:scale-110 transition-transform duration-500">Look for Stars</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="fade-in-section opacity-0 translate-y-10 transition-all duration-1000 ease-out md:order-1" style="transition-delay: 300ms;">
+                        <div class="space-y-6">
+                            <div>
+                                <h3 class="text-2xl md:text-3xl font-bold text-white mb-3">Look for Stars</h3>
+                                <div class="flex flex-wrap gap-2 text-xs font-mono text-zinc-400">
+                                    <span class="border border-zinc-700 px-2 py-1 rounded">JPHACKS 2022</span>
+                                    <span class="border border-zinc-700 px-2 py-1 rounded">Frontend</span>
+                                </div>
+                            </div>
+                            <p class="text-zinc-400 leading-relaxed">
+                                人工衛星から取得した街の明かりと気象情報を掛け合わせ、「今、星が一番綺麗に見える場所」を地図上に可視化。フロントエンド全域を担当し、人の心を動かす美しい体験のデザインを追求しました。
+                            </p>
+                            <a href="https://github.com/jphacks/D_2201" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-medium text-white hover:text-zinc-300 transition-colors pb-1 border-b border-white hover:border-zinc-300">
+                                GitHubを見る <i data-lucide="github" class="w-3.5 h-3.5"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. ロードマップ（非表示化） -->
+    <!-- 
+    <section class="py-32 px-6 bg-white text-zinc-900 border-t border-zinc-100">
+        <div class="max-w-4xl mx-auto">
+            <div class="fade-in-section opacity-0 translate-y-10 transition-all duration-1000 ease-out" style="transition-delay: 0ms;">
+                <h2 class="text-3xl md:text-4xl font-bold mb-16 text-center tracking-tight">Roadmap</h2>
+            </div>
+            
+            <div class="space-y-12 relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-transparent before:via-zinc-300 before:to-transparent">
+                
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                    <div class="flex items-center justify-center w-12 h-12 rounded-full border-4 border-white bg-zinc-200 text-zinc-600 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 text-xs font-bold tracking-wider">
+                        PAST
+                    </div>
+                    <div class="fade-in-section opacity-0 translate-y-10 transition-all duration-1000 ease-out w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)]" style="transition-delay: 100ms;">
+                        <div class="p-8 rounded-2xl bg-zinc-50 border border-zinc-100 hover:border-zinc-300 transition-colors">
+                            <h3 class="font-bold text-xl mb-3">挫折と研鑽</h3>
+                            <p class="text-zinc-600 leading-relaxed">
+                                学生起業での悔しい失敗をバネに、理想を自らの手で形にするため、デザインからAI・バックエンドまで領域を越えた開発技術を徹底的に磨き上げました。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                    <div class="flex items-center justify-center w-12 h-12 rounded-full border-4 border-white bg-zinc-900 text-white shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 text-xs font-bold tracking-wider">
+                        NOW
+                    </div>
+                    <div class="fade-in-section opacity-0 translate-y-10 transition-all duration-1000 ease-out w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)]" style="transition-delay: 200ms;">
+                        <div class="p-8 rounded-2xl bg-zinc-50 border border-zinc-100 hover:border-zinc-300 transition-colors">
+                            <h3 class="font-bold text-xl mb-3">対話と開発</h3>
+                            <p class="text-zinc-600 leading-relaxed">
+                                多様な価値観から学ぶための「100人との対話」の実施と、AI社員SaaS『ひとり社長』のプロトタイプ開発・検証。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                    <div class="flex items-center justify-center w-12 h-12 rounded-full border-4 border-white bg-zinc-500 text-white shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 text-xs font-bold tracking-wider">
+                        NEXT
+                    </div>
+                    <div class="fade-in-section opacity-0 translate-y-10 transition-all duration-1000 ease-out w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)]" style="transition-delay: 300ms;">
+                        <div class="p-8 rounded-2xl bg-zinc-50 border border-zinc-100 hover:border-zinc-300 transition-colors">
+                            <h3 class="font-bold text-xl mb-3">泥臭い課題解決の実践</h3>
+                            <p class="text-zinc-600 leading-relaxed">
+                                『ひとり社長』のクローズドリリースを通し、初期ユーザーの生の声に揉まれながら、机上の空論ではない「使われるプロダクト」への改善を繰り返す。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                    <div class="flex items-center justify-center w-12 h-12 rounded-full border-4 border-white bg-zinc-300 text-zinc-600 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 text-xs font-bold tracking-wider">
+                        FUTURE
+                    </div>
+                    <div class="fade-in-section opacity-0 translate-y-10 transition-all duration-1000 ease-out w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)]" style="transition-delay: 400ms;">
+                        <div class="p-8 rounded-2xl bg-zinc-50 border border-zinc-100 hover:border-zinc-300 transition-colors">
+                            <h3 class="font-bold text-xl mb-3">技術で「できない」をなくす裏方へ</h3>
+                            <p class="text-zinc-600 leading-relaxed">
+                                資金やリソースの壁で立ち止まっている人の熱量を、テクノロジーの力でブーストできる。そんな、実務と技術を繋ぐブリッジのような存在になること。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    -->
+
+    <!-- 7. コンタクト -->
+    <section class="py-32 px-6 bg-white text-zinc-900 text-center">
+        <div class="max-w-2xl mx-auto space-y-10">
+            <div class="fade-in-section opacity-0 translate-y-10 transition-all duration-1000 ease-out" style="transition-delay: 0ms;">
+                <h2 class="text-4xl font-bold tracking-tight">Let's Talk</h2>
+            </div>
+            <div class="fade-in-section opacity-0 translate-y-10 transition-all duration-1000 ease-out" style="transition-delay: 200ms;">
+                <p class="text-lg text-zinc-600 leading-relaxed text-left md:text-center">
+                    技術やAIについては必死に学んできましたが、実際のビジネス現場や、プロダクトを使うユーザーへの解像度が私はまだ荒い状態です。<br class="hidden md:block"/>
+                    もしよろしければ、あなたのレンズを通したリアルな業界のお話を、オンラインで30分ほど聞かせていただけませんか？
+                    お気軽に以下のリンクより日程調整していただければ幸いです！
+                </p>
+            </div>
+            <div class="fade-in-section opacity-0 translate-y-10 transition-all duration-1000 ease-out" style="transition-delay: 400ms;">
+                <a href="https://app.spirinc.com/t/rIk55scCVMVrlFUb6yJpJ/as/wbsDJI--pwPlhweARGYsS/confirm" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-8 py-4 text-base font-bold text-white transition-all duration-300 bg-zinc-900 rounded-full hover:bg-zinc-800 hover:scale-105 shadow-xl shadow-zinc-900/20">
+                    👉 Spirで日程調整
+                </a>
+            </div>
+            
+            <div class="fade-in-section opacity-0 translate-y-10 transition-all duration-1000 ease-out" style="transition-delay: 600ms;">
+                <div class="flex justify-center gap-8 mt-16 text-zinc-400">
+                    <a href="https://x.com/Yokoi_Actria" class="hover:text-zinc-900 transition-colors hover:-translate-y-1 transform"><i data-lucide="twitter" class="w-6 h-6"></i></a>
+                    <a href="https://github.com/shellle" target="_blank" rel="noopener noreferrer" class="hover:text-zinc-900 transition-colors hover:-translate-y-1 transform"><i data-lucide="github" class="w-6 h-6"></i></a>
+                    <a href="https://atcoder.jp/users/latitu?contestType=heuristic" target="_blank" rel="noopener noreferrer" class="hover:text-zinc-900 transition-colors hover:-translate-y-1 transform font-bold font-mono flex items-center">
+                        AtCoder
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-8 text-center text-sm text-zinc-500 bg-white border-t border-zinc-100">
+        © <script>document.write(new Date().getFullYear())</script> Creator Profile. All rights reserved.
+    </footer>
+
+    <!-- スクロールアニメーションとアイコンの制御スクリプト -->
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            // Lucideアイコンの初期化
+            lucide.createIcons();
+
+            // スクロール時のフェードインアニメーション制御 (Intersection Observer)
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        // 要素が画面に入ったら、隠すためのクラスを消して表示用クラスを付与
+                        entry.target.classList.remove('opacity-0', 'translate-y-10');
+                        entry.target.classList.add('opacity-100', 'translate-y-0');
+                        // 一度表示したら監視を終了（アニメーションは1回だけ）
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            // .fade-in-section クラスを持つすべての要素を監視対象にする
+            const fadeElements = document.querySelectorAll('.fade-in-section');
+            fadeElements.forEach(el => observer.observe(el));
+        });
+    </script>
+</body>
+</html>
